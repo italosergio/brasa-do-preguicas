@@ -1,0 +1,111 @@
+.bp-v2 {
+& {--paper:#f4eee1;--paper2:#efe6d3;--ink:#221a12;--ember:#b33a17;--river:#17594f;--line:#221a12}
+&, & *{box-sizing:border-box;margin:0}
+
+& {background:var(--paper);color:var(--ink);font-family:'Libre Franklin',sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.paper{display:grid;grid-template-columns:168px 1fr;min-height:100vh}
+/* trilho lateral numerado */
+.rail{position:sticky;top:0;height:100vh;border-right:2px solid var(--line);padding:28px 22px;display:flex;flex-direction:column;gap:48px;background:var(--paper)}
+.rail-mark{font-family:'Instrument Serif',serif;font-size:34px}
+.rail nav{display:flex;flex-direction:column;gap:20px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.rail nav span{font-family:'Space Mono',monospace;color:var(--ember);margin-right:10px;font-size:12px}
+.rail nav a:hover{color:var(--ember)}
+.rail-foot{margin-top:auto;font-family:'Space Mono',monospace;font-size:11px;line-height:1.7;text-transform:uppercase}
+main{overflow:hidden}
+/* manchete de jornal */
+.masthead{padding:34px clamp(20px,5vw,72px) 0}
+.dateline{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:4px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(72px,13.5vw,196px);line-height:.88;letter-spacing:-.02em;padding:36px 0 8px}
+h1 em{font-style:italic;color:var(--ember)}
+.deck{display:grid;grid-template-columns:1.2fr 1fr auto;gap:32px;align-items:start;border-top:1px solid var(--line);padding:26px 0 34px}
+.quote{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(26px,3vw,40px);line-height:1.15}
+.deck p:nth-child(2){line-height:1.65;font-size:16px;max-width:42ch}
+.deck-actions{display:flex;flex-direction:column;gap:12px}
+.btn-solid,.btn-line{display:inline-block;padding:14px 22px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.1em;transition:.2s;white-space:nowrap}
+.btn-solid{background:var(--ink);color:var(--paper);box-shadow:6px 6px 0 var(--ember)}
+.btn-solid:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--ember)}
+.btn-line{border:2px solid var(--ink)}
+.btn-line:hover{background:var(--river);border-color:var(--river);color:#fff}
+.cover{margin:0 calc(clamp(20px,5vw,72px) * -1)}
+.cover img{width:100%;height:min(72vh,680px);object-fit:cover}
+figcaption{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:12px clamp(20px,5vw,72px)}
+section{padding:clamp(56px,8vw,110px) clamp(20px,5vw,72px)}
+.folio{font-family:'Space Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--ember);border-bottom:2px solid var(--line);padding-bottom:12px;margin-bottom:44px}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,6.5vw,88px);line-height:.98}
+h2 em{font-style:italic;color:var(--river)}
+/* carta assimétrica */
+.letter-grid{display:grid;grid-template-columns:1.1fr .9fr .8fr;gap:clamp(24px,4vw,56px);align-items:start}
+.letter-body p{line-height:1.75;font-size:17px;margin-bottom:20px}
+.drop{font-family:'Instrument Serif',serif;font-size:64px;line-height:.8;float:left;padding:6px 10px 0 0;color:var(--ember)}
+.sign{font-family:'Instrument Serif',serif;font-style:italic;font-size:24px}
+.letter-photo{transform:rotate(2deg)}
+.letter-photo img{aspect-ratio:4/5;object-fit:cover;border:2px solid var(--line)}
+.letter-photo figcaption{padding:10px 2px}
+.notes{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--line);margin-top:56px;padding:0}
+.notes li{padding:20px;font-size:14px;line-height:1.5}
+.notes li+li{border-left:1px solid var(--line)}
+.notes b{display:block;font-family:'Instrument Serif',serif;font-size:26px;font-weight:400}
+/* cardápio como peça central */
+.menu{background:var(--ink);color:var(--paper)}
+.menu .folio{color:#e8a33d;border-color:var(--paper)}
+.menu h2 em{color:#e8a33d}
+.menu-head{display:grid;grid-template-columns:1.4fr .6fr;gap:32px;align-items:end;margin-bottom:56px}
+.menu-head .folio{grid-column:1/-1;margin-bottom:0}
+.menu-note{line-height:1.65;opacity:.85}
+.menu-cols{columns:2;column-gap:clamp(40px,6vw,90px)}
+.menu-block{break-inside:avoid;margin-bottom:48px}
+.menu-block h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:34px;border-bottom:1px solid rgba(244,238,225,.4);padding-bottom:12px;margin-bottom:20px}
+.menu-block h3 span{font-family:'Space Mono',monospace;font-size:13px;color:#e8a33d;margin-right:14px;vertical-align:super}
+.dish{margin-bottom:18px}
+.dish-line{display:flex;align-items:baseline;gap:10px}
+.dish-name{font-weight:700;font-size:17px}
+.dots{flex:1;border-bottom:2px dotted rgba(244,238,225,.45);transform:translateY(-4px)}
+.dish-price{font-family:'Space Mono',monospace;font-weight:700;color:#e8a33d}
+.dish p{opacity:.75;font-size:14px;margin-top:3px}
+/* galeria horizontal */
+.figures{padding-right:0}
+.strip{display:flex;gap:28px;overflow-x:auto;padding:48px clamp(20px,5vw,72px) 24px 0;scroll-snap-type:x mandatory}
+.fig{flex:0 0 min(420px,78vw);scroll-snap-align:start}
+.fig.down{margin-top:56px}
+.fig img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--line)}
+.fig figcaption{padding:10px 2px}
+/* reserva como canhoto */
+.reserve{background:var(--paper2)}
+.ticket{display:grid;grid-template-columns:1.1fr .9fr;border:2px solid var(--line);background:var(--paper)}
+.ticket-main{padding:clamp(28px,4vw,56px)}
+.ticket-main p{line-height:1.7;margin-top:22px;max-width:46ch}
+.ticket-contact{font-family:'Space Mono',monospace;font-size:13px;text-transform:uppercase}
+.stub{border-left:2px dashed var(--line);padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr 1fr;gap:20px;align-content:start;position:relative}
+.stub label{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;display:flex;flex-direction:column;gap:8px}
+.stub input,.stub select{font:inherit;font-size:16px;padding:12px;border:2px solid var(--line);background:transparent;border-radius:0;color:var(--ink)}
+.stub button{grid-column:1/-1;background:var(--ember);color:#fff;border:2px solid var(--line);padding:16px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;cursor:pointer;box-shadow:6px 6px 0 var(--ink);transition:.2s}
+.stub button:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 var(--ink)}
+footer{border-top:4px solid var(--line);padding:48px clamp(20px,5vw,72px);text-align:center}
+.foot-mark{font-family:'Instrument Serif',serif;font-size:clamp(40px,6vw,72px)}
+.foot-mark em{font-style:italic;color:var(--ember)}
+footer p{margin-top:10px;font-size:14px}
+.fine{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;opacity:.7}
+.wa-ball{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);z-index:50}
+@media(max-width:900px){
+.paper{grid-template-columns:1fr}
+.rail{position:sticky;top:0;height:auto;flex-direction:row;align-items:center;gap:20px;padding:14px 18px;border-right:0;border-bottom:2px solid var(--line);z-index:40}
+.rail nav{flex-direction:row;gap:16px;font-size:11px}
+.rail nav span{display:none}
+.rail-foot{display:none}
+.deck,.letter-grid,.menu-head,.ticket{grid-template-columns:1fr}
+.menu-cols{columns:1}
+.notes{grid-template-columns:1fr 1fr}
+.notes li:nth-child(3){border-left:0}
+.notes li{border-top:1px solid var(--line)}
+.stub{border-left:0;border-top:2px dashed var(--line)}
+.cover img{height:52vh}
+}
+
+}
+
+.bp-v2 .rail-switch { background: none; border: 0; border-top: 1px solid var(--line); padding-top: 16px; cursor: pointer; font: inherit; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: .08em; text-align: left; color: inherit; }
+.bp-v2 .rail-switch span { font-family: 'Space Mono', monospace; color: var(--ember); margin-right: 10px; font-size: 12px; }
+.bp-v2 .rail-switch:hover { color: var(--ember); }
+@media (max-width: 900px) { .bp-v2 .rail-switch { border-top: 0; padding-top: 0; font-size: 11px; } .bp-v2 .rail-switch span { display: none; } }
