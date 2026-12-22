@@ -1,3 +1,8 @@
+/* Casca: sem a margem padrão do navegador (era a moldura branca nas bordas) */
+html, body { margin: 0; padding: 0; }
+body { background: #f4eee1; }
+#root { min-height: 100svh; }
+
 /* Modal de escolha de versão — identidade própria, sem herdar das versões */
 .version-overlay {
   position: fixed;

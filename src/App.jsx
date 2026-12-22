@@ -18,9 +18,12 @@ export default function App() {
     setChoosing(false);
   };
 
-  // Ao trocar de versão, volta ao topo (as alturas das páginas são bem diferentes).
+  // Ao trocar de versão, volta ao topo (as alturas das páginas são bem diferentes)
+  // e o fundo da página acompanha a versão, sem faixa branca no overscroll.
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.body.style.background =
+      version === 'cinematografica' ? '#1c1410' : '#f4eee1';
   }, [version]);
 
   return (
