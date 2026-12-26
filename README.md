@@ -1,4 +1,16 @@
+<div align="center">
+
 # Brasa do Preguiças
+
+### Concept restaurant website with two switchable versions: editorial newspaper and cinematic
+
+[![Live site](https://img.shields.io/badge/Live-brasa--do--preguicas.vercel.app-0A1F44?style=for-the-badge)](https://brasa-do-preguicas.vercel.app)
+
+<img src="docs/screenshot.webp" alt="Screenshot of the Brasa do Preguiças homepage" width="100%" />
+
+</div>
+
+---
 
 Site fictício de restaurante de cozinha de brasa às margens do rio Preguiças,
 em Barreirinhas/MA (Lençóis Maranhenses). Conceito criado para portfólio, com
